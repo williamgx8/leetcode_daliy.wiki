@@ -7,4 +7,5 @@ https://leetcode.cn/problems/non-overlapping-intervals/?company_slug=bytedance �
 https://leetcode.cn/problems/minimum-number-of-arrows-to-burst-balloons/ 用最小数量的箭引爆气球 <br/>
 https://leetcode.cn/problems/single-number-ii/ 只出现一次的数字II <br/>
 https://leetcode.cn/problems/single-number-iii/?company_slug=bytedance 只出现一次的数字III <br/>
+https://leetcode.cn/problems/design-linked-list/?company_slug=bytedance  设计链表<br/>
 

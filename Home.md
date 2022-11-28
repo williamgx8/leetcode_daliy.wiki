@@ -9,4 +9,6 @@ https://leetcode.cn/problems/single-number-ii/ 只出现一次的数字II <br/>
 https://leetcode.cn/problems/single-number-iii/?company_slug=bytedance 只出现一次的数字III <br/>
 https://leetcode.cn/problems/design-linked-list/?company_slug=bytedance  设计链表<br/>
 https://leetcode.cn/problems/distinct-subsequences/?company_slug=bytedance 不同的子序列<br/>
+https://leetcode.cn/problems/paint-house/description/ 粉刷房子<br/>
+https://leetcode.cn/problems/text-justification/?company_slug=bytedance  文本左右对齐<br/>
 

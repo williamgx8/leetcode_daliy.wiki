@@ -1,4 +1,4 @@
-2022.11.14 -
+2022.11.14 - 2022.11.29
 
 https://leetcode.cn/problems/find-all-anagrams-in-a-string/?company_slug=bytedance 找到字符串中所有字母异位词<br/>
 https://leetcode.cn/problems/li-wu-de-zui-da-jie-zhi-lcof/?company_slug=bytedance  礼物的最大价值<br/>
@@ -11,4 +11,8 @@ https://leetcode.cn/problems/design-linked-list/?company_slug=bytedance  设计�
 https://leetcode.cn/problems/distinct-subsequences/?company_slug=bytedance 不同的子序列<br/>
 https://leetcode.cn/problems/paint-house/description/ 粉刷房子<br/>
 https://leetcode.cn/problems/text-justification/?company_slug=bytedance  文本左右对齐 * <br/>
+
+2022.12.5 - 
+
+
 

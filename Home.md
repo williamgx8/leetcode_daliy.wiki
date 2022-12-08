@@ -16,4 +16,5 @@ https://leetcode.cn/problems/text-justification/?company_slug=bytedance  文本�
 
 https://leetcode.cn/problems/ambiguous-coordinates/description/  模糊坐标 <br/>
 https://leetcode.cn/problems/android-unlock-patterns/?company_slug=bytedance  安卓系统手势解锁 <br/>
+https://leetcode.cn/problems/delete-operation-for-two-strings/?company_slug=bytedance  两个字符串的删除动作<br/>
 

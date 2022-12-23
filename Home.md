@@ -20,3 +20,4 @@ https://leetcode.cn/problems/delete-operation-for-two-strings/?company_slug=byte
 https://leetcode.cn/problems/possible-bipartition/?company_slug=bytedance  可能的二分法<br/>
 https://leetcode.cn/problems/network-delay-time/   网络延迟时间<br/>
 https://leetcode.cn/problems/all-paths-from-source-to-target/   所有可能得路径<br/>
+https://leetcode.cn/problems/redundant-connection/    冗余连接<br/>

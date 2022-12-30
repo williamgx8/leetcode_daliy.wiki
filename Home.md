@@ -22,5 +22,4 @@ https://leetcode.cn/problems/network-delay-time/   网络延迟时间<br/>
 https://leetcode.cn/problems/all-paths-from-source-to-target/   所有可能得路径<br/>
 https://leetcode.cn/problems/cheapest-flights-within-k-stops/   K站中转内最便宜的航班<br/>
 https://leetcode.cn/problems/reachable-nodes-in-subdivided-graph/  细分图中可到达节点<br/>
-https://leetcode.cn/problems/minimum-weighted-subgraph-with-the-required-paths/   得到要求路径的最小带权子图<br/>
-https://leetcode.cn/problems/path-with-minimum-effort/   最小体力消耗路径<br/>
+https://leetcode.cn/problems/minimum-weighted-subgraph-with-the-required-paths/   得到要求路径的最小带权子图<br/>https://leetcode.cn/problems/number-of-restricted-paths-from-first-to-last-node/  从第一个节点出发到最后一个节点的受限路径数<br/>

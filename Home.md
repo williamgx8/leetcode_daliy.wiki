@@ -29,3 +29,6 @@ https://leetcode.cn/problems/minimum-weighted-subgraph-with-the-required-paths/ 
 
 -- 并查集 --<br/>
 2023.01.09 - 
+
+https://leetcode.cn/problems/surrounded-regions/  被围绕的区域<br/>
+https://leetcode.cn/problems/graph-valid-tree/  以图判树<br/>

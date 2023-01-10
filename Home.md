@@ -33,3 +33,6 @@ https://leetcode.cn/problems/minimum-weighted-subgraph-with-the-required-paths/ 
 https://leetcode.cn/problems/surrounded-regions/  被围绕的区域<br/>
 https://leetcode.cn/problems/number-of-connected-components-in-an-undirected-graph/  无向图中连通分量的数目<br/>
 https://leetcode.cn/problems/graph-valid-tree/  以图判树<br/>
+https://leetcode.cn/problems/redundant-connection/  冗余连接<br/>
+https://leetcode.cn/problems/redundant-connection-ii/   冗余连接II<br/>
+https://leetcode.cn/problems/number-of-islands-ii/  岛屿数量II<br/>

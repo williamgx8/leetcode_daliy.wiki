@@ -31,4 +31,5 @@ https://leetcode.cn/problems/minimum-weighted-subgraph-with-the-required-paths/ 
 2023.01.09 - 
 
 https://leetcode.cn/problems/surrounded-regions/  被围绕的区域<br/>
+https://leetcode.cn/problems/number-of-connected-components-in-an-undirected-graph/  无向图中连通分量的数目<br/>
 https://leetcode.cn/problems/graph-valid-tree/  以图判树<br/>

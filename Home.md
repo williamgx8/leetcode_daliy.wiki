@@ -39,3 +39,4 @@ https://leetcode.cn/problems/number-of-islands-ii/  岛屿的数量II <br/>
 
 并查集非最优<br/>
 https://leetcode.cn/problems/couples-holding-hands/description/  情侣牵手<br/>
+https://leetcode.cn/problems/number-of-distinct-islands/  不同岛屿的数量<br/>

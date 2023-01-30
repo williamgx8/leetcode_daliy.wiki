@@ -39,12 +39,12 @@ https://leetcode.cn/problems/accounts-merge/  账户合并<br/>
 https://leetcode.cn/problems/sentence-similarity-ii/description/  句子相似性II<br/>
 https://leetcode.cn/problems/making-a-large-island/  最大人工岛<br/>
 https://leetcode.cn/problems/largest-component-size-by-common-factor/description/  按公因数计算最大组件大小<br/>
+https://leetcode.cn/problems/satisfiability-of-equality-equations/  等式方程的可满足性<br/>
 
 并查集非最优<br/>
 https://leetcode.cn/problems/couples-holding-hands/description/  情侣牵手<br/>
 https://leetcode.cn/problems/number-of-distinct-islands/  不同岛屿的数量<br/>
 https://leetcode.cn/problems/swim-in-rising-water/  水位上升的泳池中游泳<br/>
-https://leetcode.cn/problems/satisfiability-of-equality-equations/  等式方程的可满足性<br/>
 https://leetcode.cn/problems/evaluate-division/ 除法求值<br/>
 https://leetcode.cn/problems/validate-binary-tree-nodes/  验证二叉树<br/>
 https://leetcode.cn/problems/min-cost-to-connect-all-points/ 连接所有点的最小费用<br/>

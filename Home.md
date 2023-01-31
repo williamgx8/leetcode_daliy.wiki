@@ -20,7 +20,6 @@ https://leetcode.cn/problems/text-justification/?company_slug=bytedance  文本�
 https://leetcode.cn/problems/ambiguous-coordinates/description/  模糊坐标 <br/>
 https://leetcode.cn/problems/android-unlock-patterns/?company_slug=bytedance  安卓系统手势解锁 <br/>
 https://leetcode.cn/problems/delete-operation-for-two-strings/?company_slug=bytedance  两个字符串的删除动作<br/>
-https://leetcode.cn/problems/possible-bipartition/?company_slug=bytedance  可能的二分法<br/>
 https://leetcode.cn/problems/network-delay-time/   网络延迟时间<br/>
 https://leetcode.cn/problems/all-paths-from-source-to-target/   所有可能得路径<br/>
 https://leetcode.cn/problems/cheapest-flights-within-k-stops/   K站中转内最便宜的航班<br/>
@@ -47,10 +46,17 @@ https://leetcode.cn/problems/couples-holding-hands/description/  情侣牵手<br
 https://leetcode.cn/problems/number-of-distinct-islands/  不同岛屿的数量<br/>
 https://leetcode.cn/problems/swim-in-rising-water/  水位上升的泳池中游泳<br/>
 https://leetcode.cn/problems/evaluate-division/ 除法求值<br/>
-https://leetcode.cn/problems/divide-nodes-into-the-maximum-number-of-groups/  将节点分成尽可能多的组<br/>
+https://leetcode.cn/problems/regions-cut-by-slashes/  由斜杠划分区域<br/>
+https://leetcode.cn/problems/minimum-score-of-a-path-between-two-cities/  两个城市间路径的最小分数<br/>
+https://leetcode.cn/problems/number-of-ways-to-reorder-array-to-get-same-bst/ 将子数组重新排序得到同一个二叉搜索树的方案数<br/>
+https://leetcode.cn/problems/find-all-people-with-secret/  找出知晓秘密的所有专家<br/>
 
 -- 最小生成树 --<br/>
 https://leetcode.cn/problems/min-cost-to-connect-all-points/ 连接所有点的最小费用<br/>
 
+-- 二分图相关 -- <br/>
+https://leetcode.cn/problems/divide-nodes-into-the-maximum-number-of-groups/  将节点分成尽可能多的组<br/>
+https://leetcode.cn/problems/possible-bipartition/?company_slug=bytedance  可能的二分法<br/>
+https://leetcode.cn/problems/is-graph-bipartite/  判断二分图<br/>
 
 

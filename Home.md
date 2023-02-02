@@ -48,8 +48,8 @@ https://leetcode.cn/problems/number-of-distinct-islands/  不同岛屿的数量<
 https://leetcode.cn/problems/swim-in-rising-water/  水位上升的泳池中游泳<br/>
 https://leetcode.cn/problems/evaluate-division/ 除法求值<br/>
 https://leetcode.cn/problems/minimum-score-of-a-path-between-two-cities/  两个城市间路径的最小分数<br/>
-https://leetcode.cn/problems/number-of-ways-to-reorder-array-to-get-same-bst/ 将子数组重新排序得到同一个二叉搜索树的方案数<br/>
 https://leetcode.cn/problems/find-all-people-with-secret/  找出知晓秘密的所有专家<br/>
+https://leetcode.cn/problems/bricks-falling-when-hit/  打砖块<br/>
 
 -- 最小生成树 --<br/>
 https://leetcode.cn/problems/min-cost-to-connect-all-points/ 连接所有点的最小费用<br/>

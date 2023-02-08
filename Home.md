@@ -69,3 +69,9 @@ https://leetcode.cn/problems/possible-bipartition/?company_slug=bytedance  可�
 https://leetcode.cn/problems/is-graph-bipartite/  判断二分图<br/>
 
 
+
+***** 动态规划
+-- 背包 ---<br/>
+* 0-1背包<br/>
+
+* 完全背包<br/>

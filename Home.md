@@ -32,7 +32,6 @@ https://leetcode.cn/problems/path-with-maximum-probability/  概率最大的路�
 https://leetcode.cn/problems/number-of-ways-to-arrive-at-destination/  到达目的地的方案数<br/>
 https://leetcode.cn/problems/second-minimum-time-to-reach-destination/ 到达目的地的第二短时间<br/>
 https://leetcode.cn/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/ 阈值距离内邻居最少的城市<br/>
-https://leetcode.cn/problems/minimum-obstacle-removal-to-reach-corner/  到达角落需要移除障碍物的最小数目
 
 
 -- 并查集 --<br/>

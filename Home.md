@@ -41,7 +41,6 @@ https://leetcode.cn/problems/number-of-connected-components-in-an-undirected-gra
 https://leetcode.cn/problems/graph-valid-tree/  以图判树<br/>
 https://leetcode.cn/problems/redundant-connection/  冗余连接<br/>
 https://leetcode.cn/problems/redundant-connection-ii/   冗余连接II<br/>
-https://leetcode.cn/problems/validate-binary-tree-nodes/  验证二叉树<br/>
 https://leetcode.cn/problems/number-of-islands-ii/  岛屿的数量II <br/>
 https://leetcode.cn/problems/accounts-merge/  账户合并<br/>
 https://leetcode.cn/problems/sentence-similarity-ii/description/  句子相似性II<br/>
@@ -58,6 +57,7 @@ https://leetcode.cn/problems/swim-in-rising-water/  水位上升的泳池中游�
 https://leetcode.cn/problems/evaluate-division/ 除法求值<br/>
 https://leetcode.cn/problems/minimum-score-of-a-path-between-two-cities/  两个城市间路径的最小分数<br/>
 https://leetcode.cn/problems/find-all-people-with-secret/  找出知晓秘密的所有专家<br/>
+https://leetcode.cn/problems/validate-binary-tree-nodes/  验证二叉树<br/>
 
 -- 最小生成树 --<br/>
 https://leetcode.cn/problems/min-cost-to-connect-all-points/ 连接所有点的最小费用<br/>

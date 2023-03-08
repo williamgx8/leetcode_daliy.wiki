@@ -67,7 +67,19 @@ https://leetcode.cn/problems/divide-nodes-into-the-maximum-number-of-groups/  �
 https://leetcode.cn/problems/possible-bipartition/?company_slug=bytedance  可能的二分法<br/>
 https://leetcode.cn/problems/is-graph-bipartite/  判断二分图<br/>
 
-
+-- 拓扑排序 --<br/>
+https://leetcode.cn/problems/minimum-height-trees/ 最小高度树<br/>
+https://leetcode.cn/problems/rank-transform-of-a-matrix/  矩阵转换后的秩<br/>
+https://leetcode.cn/problems/longest-path-with-different-adjacent-characters/ 相邻字符不同的最长路径<br/>
+https://leetcode.cn/problems/cat-and-mouse/ 猫和老鼠<br/>
+https://leetcode.cn/problems/parallel-courses/ 并行课程<br/>
+https://leetcode.cn/problems/loud-and-rich/ 喧闹和富有<br/>
+https://leetcode.cn/problems/maximum-employees-to-be-invited-to-a-meeting/ 参加会议的最多员工数<br/>
+https://leetcode.cn/problems/course-schedule-iv/  课程表IV<br/>
+https://leetcode.cn/problems/find-all-possible-recipes-from-given-supplies/  从给定原材料中找到可以做出的菜<br/>
+https://leetcode.cn/problems/fpTFWP/  最长递增路径<br/>
+https://leetcode.cn/problems/tree-diameter/ 树的直径
+https://leetcode.cn/problems/sort-items-by-groups-respecting-dependencies/ 项目管理<br/>
 
 ***** 动态规划<br/>
 -- 背包 ---<br/>

@@ -70,7 +70,6 @@ https://leetcode.cn/problems/is-graph-bipartite/  判断二分图<br/>
 -- 拓扑排序 --<br/>
 https://leetcode.cn/problems/minimum-height-trees/ 最小高度树<br/>
 https://leetcode.cn/problems/rank-transform-of-a-matrix/  矩阵转换后的秩<br/>
-https://leetcode.cn/problems/longest-path-with-different-adjacent-characters/ 相邻字符不同的最长路径<br/>
 https://leetcode.cn/problems/cat-and-mouse/ 猫和老鼠<br/>
 https://leetcode.cn/problems/parallel-courses/ 并行课程<br/>
 https://leetcode.cn/problems/loud-and-rich/ 喧闹和富有<br/>

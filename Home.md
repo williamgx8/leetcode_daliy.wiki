@@ -85,3 +85,6 @@ https://leetcode.cn/problems/sort-items-by-groups-respecting-dependencies/ 项�
 * 0-1背包<br/>
 
 * 完全背包<br/>
+
+-- 树形DP --<br/>
+https://leetcode.cn/problems/longest-path-with-different-adjacent-characters/description/  相邻字符不同的最长路径<br/>

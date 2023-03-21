@@ -74,11 +74,11 @@ https://leetcode.cn/problems/parallel-courses/ 并行课程<br/>
 https://leetcode.cn/problems/loud-and-rich/ 喧闹和富有<br/>
 https://leetcode.cn/problems/maximum-employees-to-be-invited-to-a-meeting/ 参加会议的最多员工数<br/>
 https://leetcode.cn/problems/find-all-possible-recipes-from-given-supplies/  从给定原材料中找到可以做出的菜<br/>
-https://leetcode.cn/problems/fpTFWP/  最长递增路径<br/>
 https://leetcode.cn/problems/sort-items-by-groups-respecting-dependencies/ 项目管理<br/>
 https://leetcode.cn/problems/all-ancestors-of-a-node-in-a-directed-acyclic-graph/description/ 有向无环图中一个节点的所有祖先<br/>
-https://leetcode.cn/problems/strange-printer-ii/description/ 奇怪的打印机II<br/>
 https://leetcode.cn/problems/longest-cycle-in-a-graph/description/ 图中的最长环<br/>
+https://leetcode.cn/problems/build-a-matrix-with-conditions/description/ 给定条件下构造矩阵<br/>
+https://leetcode.cn/problems/parallel-courses-iii/description/ 并行课程III<br/>
 
 
 ***** 动态规划<br/>

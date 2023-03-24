@@ -79,7 +79,7 @@ https://leetcode.cn/problems/all-ancestors-of-a-node-in-a-directed-acyclic-graph
 https://leetcode.cn/problems/longest-cycle-in-a-graph/description/ 图中的最长环<br/>
 https://leetcode.cn/problems/build-a-matrix-with-conditions/description/ 给定条件下构造矩阵<br/>
 https://leetcode.cn/problems/parallel-courses-iii/description/ 并行课程III<br/>
-
+https://leetcode.cn/problems/largest-color-value-in-a-directed-graph/  有向图中最大颜色值<br/>
 
 ***** 动态规划<br/>
 -- 背包 ---<br/>

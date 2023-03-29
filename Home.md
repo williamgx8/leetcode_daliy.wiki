@@ -82,6 +82,14 @@ https://leetcode.cn/problems/parallel-courses-iii/description/ 并行课程III<b
 https://leetcode.cn/problems/largest-color-value-in-a-directed-graph/  有向图中最大颜色值<br/>
 
 ***** 动态规划<br/>
+-- 线性 --<br/>
+https://leetcode.cn/problems/maximum-sum-circular-subarray/ 环形子数组的最大和<br/>
+https://leetcode.cn/problems/max-submatrix-lcci/  最大子矩阵<br/>
+https://leetcode.cn/problems/max-sum-of-rectangle-no-larger-than-k/  矩形区域不超过K的最大数值和<br/>
+https://leetcode.cn/problems/delete-and-earn/ 删除并获得点数<br/>
+https://leetcode.cn/problems/pizza-with-3n-slices/ 3n块披萨<br/>
+https://leetcode.cn/problems/length-of-longest-fibonacci-subsequence/  最长的斐波那契子序列的长度<br/>
+
 -- 背包 ---<br/>
 * 0-1背包<br/>
 

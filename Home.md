@@ -93,7 +93,6 @@ https://leetcode.cn/problems/shortest-way-to-form-string/  形成字符串的最
 https://leetcode.cn/problems/largest-divisible-subset/  最大整除子集<br/>
 https://leetcode.cn/problems/arithmetic-slices/  等差数列划分<br/>
 https://leetcode.cn/problems/counting-bits/  比特位计数<br/>
-https://leetcode.cn/problems/minimum-swaps-to-make-sequences-increasing/   使序列递增的最小交换次数<br/>
 https://leetcode.cn/problems/largest-sum-of-averages/   最大平均值和的分组<br/>
 https://leetcode.cn/problems/paint-house-ii/  粉刷房子 II<br/>
 https://leetcode.cn/problems/odd-even-jump/   奇偶跳<br/>
@@ -101,12 +100,16 @@ https://leetcode.cn/problems/allocate-mailboxes/    安排邮筒<br/>
 https://leetcode.cn/problems/toss-strange-coins/   抛掷硬币<br/>
 https://leetcode.cn/problems/paint-house-iii/   粉刷房子III<br/>
 
-
+-- 状态机DP ---<br/>
+https://leetcode.cn/problems/minimum-swaps-to-make-sequences-increasing/   使序列递增的最小交换次数<br/>
 
 -- 背包 ---<br/>
 * 0-1背包<br/>
 
 * 完全背包<br/>
+
+-- 状态压缩DP ---<br/>
+
 
 -- 树形DP --<br/>
 https://leetcode.cn/problems/longest-path-with-different-adjacent-characters/description/  相邻字符不同的最长路径<br/>

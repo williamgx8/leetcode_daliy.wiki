@@ -99,6 +99,8 @@ https://leetcode.cn/problems/odd-even-jump/   奇偶跳<br/>
 https://leetcode.cn/problems/allocate-mailboxes/    安排邮筒<br/>
 https://leetcode.cn/problems/toss-strange-coins/   抛掷硬币<br/>
 https://leetcode.cn/problems/paint-house-iii/   粉刷房子III<br/>
+|a|b|c|
+
 
 -- 状态机DP ---<br/>
 https://leetcode.cn/problems/minimum-swaps-to-make-sequences-increasing/   使序列递增的最小交换次数<br/>

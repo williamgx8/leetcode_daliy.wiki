@@ -96,12 +96,21 @@ https://leetcode.cn/problems/counting-bits/  比特位计数<br/>
 https://leetcode.cn/problems/largest-sum-of-averages/   最大平均值和的分组<br/>
 https://leetcode.cn/problems/allocate-mailboxes/    安排邮筒<br/>
 https://leetcode.cn/problems/paint-house-iii/   粉刷房子III<br/>
+https://leetcode.cn/problems/minimum-ascii-delete-sum-for-two-strings/   两个字符串的最小ASCII删除和<br/>
+https://leetcode.cn/problems/scramble-string/  扰乱字符串<br/>
+https://leetcode.cn/problems/dungeon-game/  地下城游戏<br/>
+https://leetcode.cn/problems/minimum-falling-path-sum/  下降路径最小和<br/>
+https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/  切披萨的方案数<br/>
+https://leetcode.cn/problems/2-keys-keyboard/  只有两个键的键盘<br/>
 
 
 -- 状态机DP ---<br/>
 https://leetcode.cn/problems/minimum-swaps-to-make-sequences-increasing/   使序列递增的最小交换次数<br/>
 https://leetcode.cn/problems/paint-house-ii/  粉刷房子 II<br/>
 https://leetcode.cn/problems/odd-even-jump/   奇偶跳<br/>
+https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/   买卖股票的最佳时机含手续费<br/>
+
+
 
 -- 概率DP --<br/>
 https://leetcode.cn/problems/toss-strange-coins/   抛掷硬币<br/>

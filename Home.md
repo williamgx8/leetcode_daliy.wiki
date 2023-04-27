@@ -97,7 +97,6 @@ https://leetcode.cn/problems/largest-sum-of-averages/   最大平均值和的分
 https://leetcode.cn/problems/allocate-mailboxes/    安排邮筒<br/>
 https://leetcode.cn/problems/paint-house-iii/   粉刷房子III<br/>
 https://leetcode.cn/problems/minimum-ascii-delete-sum-for-two-strings/   两个字符串的最小ASCII删除和<br/>
-https://leetcode.cn/problems/scramble-string/  扰乱字符串<br/>
 https://leetcode.cn/problems/dungeon-game/  地下城游戏<br/>
 https://leetcode.cn/problems/minimum-falling-path-sum/  下降路径最小和<br/>
 https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/  切披萨的方案数<br/>
@@ -120,6 +119,10 @@ https://leetcode.cn/problems/toss-strange-coins/   抛掷硬币<br/>
 * 0-1背包<br/>
 
 * 完全背包<br/>
+
+-- 区间DP ----<br/>
+https://leetcode.cn/problems/scramble-string/  扰乱字符串<br/>
+
 
 
 -- 状态压缩DP ---<br/>

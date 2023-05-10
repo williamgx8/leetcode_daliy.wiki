@@ -99,8 +99,25 @@ https://leetcode.cn/problems/paint-house-iii/   粉刷房子III<br/>
 https://leetcode.cn/problems/minimum-ascii-delete-sum-for-two-strings/   两个字符串的最小ASCII删除和<br/>
 https://leetcode.cn/problems/dungeon-game/  地下城游戏<br/>
 https://leetcode.cn/problems/minimum-falling-path-sum/  下降路径最小和<br/>
-https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/  切披萨的方案数<br/>
+https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/  切披萨的方案数（没找到问题在哪）<br/>
 https://leetcode.cn/problems/2-keys-keyboard/  只有两个键的键盘<br/>
+
+https://leetcode.cn/problems/range-sum-query-immutable/   区域和检索 - 数组不可变<br/>
+https://leetcode.cn/problems/range-sum-query-2d-immutable/   二维区域和检索 - 矩阵不可变<br/>
+https://leetcode.cn/problems/maximum-size-subarray-sum-equals-k/   和等于 k 的最长子数组长<br/>
+https://leetcode.cn/problems/contiguous-array/   连续数组<br/>
+https://leetcode.cn/problems/find-the-longest-substring-containing-vowels-in-even-counts/   每个元音包含偶数次的最长子字符串<br/>
+https://leetcode.cn/problems/count-number-of-nice-subarrays/   统计「优美子数组」<br/>
+https://leetcode.cn/problems/continuous-subarray-sum/   连续的子数组和<br/>
+https://leetcode.cn/problems/find-pivot-index/  寻找数组的中心下标<br/>
+https://leetcode.cn/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/    找两个和为目标值且不重叠的子数组<br/>
+https://leetcode.cn/problems/number-of-submatrices-that-sum-to-target/   元素和为目标值的子矩阵数量<br/>
+https://leetcode.cn/problems/matrix-block-sum/   矩阵区域和<br/>
+https://leetcode.cn/problems/ZVAVXX/   乘积小于 K 的子数组<br/>
+https://leetcode.cn/problems/product-of-the-last-k-numbers/   最后 K 个数的乘积<br/>
+https://leetcode.cn/problems/xor-queries-of-a-subarray/    子数组异或查询<br/>
+https://leetcode.cn/problems/count-triplets-that-can-form-two-arrays-of-equal-xor/     形成两个异或相等数组的三元组数目<br/>
+https://leetcode.cn/problems/range-addition/  区间加法<br/>
 
 
 -- 状态机DP ---<br/>

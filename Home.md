@@ -99,7 +99,7 @@ https://leetcode.cn/problems/paint-house-iii/   粉刷房子III<br/>
 https://leetcode.cn/problems/minimum-ascii-delete-sum-for-two-strings/   两个字符串的最小ASCII删除和<br/>
 https://leetcode.cn/problems/dungeon-game/  地下城游戏<br/>
 https://leetcode.cn/problems/minimum-falling-path-sum/  下降路径最小和<br/>
-https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/  切披萨的方案数（没找到问题在哪）<br/>
+https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/  切披萨的方案数<br/>
 https://leetcode.cn/problems/2-keys-keyboard/  只有两个键的键盘<br/>
 
 

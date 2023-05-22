@@ -139,7 +139,15 @@ https://leetcode.cn/problems/toss-strange-coins/   抛掷硬币<br/>
 
 -- 区间DP ----<br/>
 https://leetcode.cn/problems/scramble-string/  扰乱字符串<br/>
-
+https://leetcode.cn/problems/longest-chunked-palindrome-decomposition/  段式回文<br/>
+https://leetcode.cn/problems/count-different-palindromic-subsequences/   统计不同回文子序列<br/>
+https://leetcode.cn/problems/minimum-insertion-steps-to-make-a-string-palindrome/  让字符串成为回文串的最少插入次数<br/>
+https://leetcode.cn/problems/remove-boxes/  移除盒子<br/>
+https://leetcode.cn/problems/minimum-score-triangulation-of-polygon/  多边形三角剖分的最低得分<br/>
+https://leetcode.cn/problems/strange-printer/  奇怪的打印机<br/>
+https://leetcode.cn/problems/minimum-cost-to-merge-stones/    合并石头的最低成本<br/>
+https://leetcode.cn/problems/predict-the-winner/   预测赢家<br/>
+https://leetcode.cn/problems/encode-string-with-shortest-length/   编码最短长度的字符串<br/>
 
 
 -- 状态压缩DP ---<br/>

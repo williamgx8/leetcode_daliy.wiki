@@ -148,7 +148,7 @@ https://leetcode.cn/problems/strange-printer/  奇怪的打印机<br/>
 https://leetcode.cn/problems/minimum-cost-to-merge-stones/    合并石头的最低成本<br/>
 https://leetcode.cn/problems/predict-the-winner/   预测赢家<br/>
 https://leetcode.cn/problems/encode-string-with-shortest-length/   编码最短长度的字符串<br/>
-
+https://leetcode.cn/problems/guess-number-higher-or-lower-ii/description/ 猜数字大小II<br/>
 
 -- 状态压缩DP ---<br/>
 
